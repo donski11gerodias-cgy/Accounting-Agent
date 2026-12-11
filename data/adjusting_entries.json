@@ -1,0 +1,4 @@
+[
+  {"id": "ADJ-2026Q1-DEP", "date": "2026-03-31", "memo": "Q1 depreciation on equipment",
+   "lines": [{"account": "7100", "debit": "475.00"}, {"account": "1510", "credit": "475.00"}]}
+]

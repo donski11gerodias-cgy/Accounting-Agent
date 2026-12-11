@@ -1,0 +1,41 @@
+Date,Description,Payee,Amount,Reference
+2026-01-02,Deposit - Invoice 1001,Acme Corp,4500.00,TX0001
+2026-01-03,Rent payment January,Harbor Properties,-1800.00,TX0002
+2026-01-05,ADOBE CREATIVE CLOUD,Adobe,-59.99,TX0003
+2026-01-08,City Power & Light,City Power,-212.40,TX0004
+2026-01-10,Google Ads campaign,Google,-350.00,TX0005
+2026-01-15,Payroll - Jan 1-15,Gusto,-2100.00,TX0006
+2026-01-18,Deposit - Invoice 1002,Beta LLC,2750.00,TX0007
+2026-01-20,Office Depot supplies,Office Depot,-145.62,TX0008
+2026-01-22,Business insurance premium,StateFarm,-420.00,TX0009
+2026-01-28,Transfer to savings,,-2000.00,TX0010
+2026-01-31,Monthly service fee,,-15.00,TX0011
+2026-01-31,Payroll - Jan 16-31,Gusto,-2100.00,TX0012
+2026-02-02,Rent payment February,Harbor Properties,-1800.00,TX0013
+2026-02-03,Deposit - Invoice 1003,Acme Corp,5200.00,TX0014
+2026-02-05,ADOBE CREATIVE CLOUD,Adobe,-59.99,TX0015
+2026-02-06,GITHUB INC,GitHub,-21.00,TX0016
+2026-02-09,City Power & Light,City Power,-198.75,TX0017
+2026-02-12,Dell laptop purchase,Dell,-1899.00,TX0018
+2026-02-14,Client lunch,Olive Garden,-86.40,TX0019
+2026-02-15,Payroll - Feb 1-15,Gusto,-2100.00,TX0020
+2026-02-20,Bank loan proceeds,First National Bank,10000.00,TX0021
+2026-02-25,Owner draw,,-1500.00,TX0022
+2026-02-27,Deposit - Invoice 1004,Gamma Inc,3900.00,TX0023
+2026-02-28,Monthly service fee,,-15.00,TX0024
+2026-02-28,Payroll - Feb 16-28,Gusto,-2100.00,TX0025
+2026-03-02,Rent payment March,Harbor Properties,-1800.00,TX0026
+2026-03-04,Facebook ads,Meta,-275.00,TX0027
+2026-03-05,ADOBE CREATIVE CLOUD,Adobe,-59.99,TX0028
+2026-03-06,GITHUB INC,GitHub,-21.00,TX0029
+2026-03-09,City Power & Light,City Power,-185.10,TX0030
+2026-03-10,Loan payment - principal,First National Bank,-750.00,TX0031
+2026-03-10,Loan payment - interest,First National Bank,-62.50,TX0032
+2026-03-12,CPA tax prep fee,Smith & Co CPAs,-650.00,TX0033
+2026-03-15,Payroll - Mar 1-15,Gusto,-2100.00,TX0034
+2026-03-18,Deposit - Invoice 1005,Beta LLC,6100.00,TX0035
+2026-03-20,Uber trip to client site,Uber,-38.25,TX0036
+2026-03-24,POS 4471 XJ MARKETPLACE,,-129.99,TX0037
+2026-03-31,Interest earned,,4.12,TX0038
+2026-03-31,Monthly service fee,,-15.00,TX0039
+2026-03-31,Payroll - Mar 16-31,Gusto,-2100.00,TX0040
