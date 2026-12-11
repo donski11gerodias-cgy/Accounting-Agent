@@ -1,0 +1,5 @@
+{
+  "as_of": "2025-12-31",
+  "_note": "Normal-side balances. The difference is posted to Owner's Capital (3000).",
+  "balances": {"1000": "15000.00", "1500": "8000.00", "1510": "-1600.00", "2500": "5000.00"}
+}

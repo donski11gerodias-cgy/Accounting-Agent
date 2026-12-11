@@ -1,0 +1,20 @@
+[
+  {"name": "client-deposits", "account": "4100", "keywords": ["invoice"], "direction": "in"},
+  {"name": "interest-income", "account": "4900", "keywords": ["interest earned", "interest paid to you"], "direction": "in"},
+  {"name": "loan-proceeds", "account": "2500", "keywords": ["loan proceeds"], "direction": "in", "priority": 10},
+  {"name": "loan-principal", "account": "2500", "keywords": ["loan payment - principal"], "direction": "out", "priority": 10},
+  {"name": "loan-interest", "account": "7000", "keywords": ["loan payment - interest"], "direction": "out", "priority": 10},
+  {"name": "rent", "account": "6000", "keywords": ["rent"], "direction": "out"},
+  {"name": "utilities", "account": "6100", "keywords": ["power", "electric", "water", "internet", "comcast"], "direction": "out"},
+  {"name": "payroll", "account": "6200", "keywords": ["payroll", "gusto", "adp"], "direction": "out"},
+  {"name": "office-supplies", "account": "6300", "keywords": ["office depot", "staples", "supplies"], "direction": "out"},
+  {"name": "software", "account": "6400", "keywords": ["adobe", "github", "microsoft", "google workspace", "slack", "zoom"], "direction": "out"},
+  {"name": "advertising", "account": "6500", "keywords": ["google ads", "facebook ads", "meta", "linkedin ads"], "direction": "out"},
+  {"name": "travel-meals", "account": "6600", "keywords": ["uber", "lyft", "lunch", "dinner", "airline", "hotel"], "direction": "out"},
+  {"name": "bank-fees", "account": "6700", "keywords": ["service fee", "wire fee", "overdraft"], "direction": "out"},
+  {"name": "professional-fees", "account": "6800", "keywords": ["cpa", "attorney", "legal", "accounting"], "direction": "out"},
+  {"name": "insurance", "account": "6900", "keywords": ["insurance"], "direction": "out"},
+  {"name": "equipment", "account": "1500", "keywords": ["laptop", "computer", "equipment"], "direction": "out", "min_amount": "1000.00", "priority": 50},
+  {"name": "owner-draw", "account": "3100", "keywords": ["owner draw", "owner withdrawal"], "direction": "out", "priority": 10},
+  {"name": "transfer-to-savings", "account": "1010", "keywords": ["transfer to savings"], "direction": "out", "priority": 10}
+]

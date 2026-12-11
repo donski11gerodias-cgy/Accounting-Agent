@@ -1,0 +1,19 @@
+[project]
+name = "accounting-agent"
+version = "0.1.0"
+description = "Autonomous accounting agent: bank transactions to journal entries, ledger and financial statements"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["anthropic"]
+dev = ["pytest"]
+
+[project.scripts]
+accounting-agent = "accounting_agent.cli:main"
+
+[tool.setuptools]
+packages = ["accounting_agent", "accounting_agent.sources"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
