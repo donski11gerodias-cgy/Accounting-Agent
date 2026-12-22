@@ -17,6 +17,7 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(prog="accounting_agent")
     sub = p.add_subparsers(dest="command", required=True)
+    sub.add_parser("web", help="open a local browser interface for the included sample")
     run = sub.add_parser("run", help="import bank CSVs, post to the ledger and produce statements")
     run.add_argument("--csv", nargs="+", default=[str(DATA / "sample_bank_statement.csv")],
                      help="bank statement CSV file(s); use FILE:ACCOUNT to set the bank account code")
@@ -35,6 +36,10 @@ def build_parser() -> argparse.ArgumentParser:
 
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
+    if args.command == "web":
+        from .web import serve
+        return serve()
+
     chart = ChartOfAccounts.from_json(args.chart) if args.chart else ChartOfAccounts.default()
     rules = RuleCategorizer.from_json(args.rules, chart)
     llm = LLMCategorizer(chart) if args.llm else None

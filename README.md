@@ -29,6 +29,18 @@ This runs the included sample (a small service business, Q1 2026) and writes to 
 | `general_ledger.csv` | Ledger card per account with running balance |
 | `review_queue.csv` | Entries parked in suspense or categorized with low confidence |
 
+### Browser test interface
+
+To try the included sample in a browser, start the local interface:
+
+```bash
+python -m accounting_agent web
+```
+
+It opens `http://127.0.0.1:8765/`. Click **Run included sample**, or upload a bank statement CSV (up to 5 MB) to run your own transactions through the pipeline. The upload form accepts the same CSV columns described below, lets you choose the cash account and date format, and infers the reporting period if dates are left blank. It displays the generated statements and review queue. Uploaded files are processed temporarily and removed after the run. The server listens on this computer only and stops when you press Ctrl+C in the terminal.
+
+To run it in GitHub Codespaces, create a Codespace from the repository branch containing these changes, then run `python -m accounting_agent web` in its terminal. Codespaces forwards port 8765 and opens the test interface preview.
+
 ### Your own data
 
 ```bash
